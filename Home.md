@@ -17,7 +17,7 @@
   + [[BI]]  
   + [[UI/UX]]  
   + [[리소스]]  
-#### 4. 회고  
+#### 4. [[회고]]  
 ### made by  
   + 김영빈 [hanyoq15 GITHUB LINK](https://github.com/hanyoq15)
   + 김채린 [seizethedaylyn GITHUB LINK](https://github.com/seizethedaylyn)
