@@ -10,8 +10,7 @@
   + [[기능 구현]]  
 ### 2. 협업  
   + [[개발 일지]] 
-### 3. 디자인  
-### 4. [[회고]]  
+### 3. 디자인
 ### made by  
   + 김영빈 [hanyoq15 GITHUB LINK](https://github.com/hanyoq15)
   + 김채린 [seizethedaylyn GITHUB LINK](https://github.com/seizethedaylyn)
