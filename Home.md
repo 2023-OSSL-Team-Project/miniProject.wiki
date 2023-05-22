@@ -11,6 +11,7 @@
 ### 2. 협업  
   + [[개발 일지]]
   + [[팀 컨벤션]]
+  + [[역할]]
 ### made by  
   + 김영빈 [hanyoq15 GITHUB LINK](https://github.com/hanyoq15)
   + 김채린 [seizethedaylyn GITHUB LINK](https://github.com/seizethedaylyn)
